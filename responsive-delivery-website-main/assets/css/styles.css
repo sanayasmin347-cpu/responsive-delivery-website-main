@@ -522,6 +522,11 @@ img {
   .home__image{
     width: 100%;
   }
+
+  .menu__container{
+    grid-template-columns: 180px;
+    justify-content: center;
+  }
 }
 /* For medium devices */
 @media screen and (min-width: 540px) {
@@ -533,11 +538,20 @@ img {
     grid-template-columns: 380px;
     justify-content: center;
   }
+
+  .menu__container{
+    grid-template-columns: repeat(2, 180px);
+    justify-content: center;
+  }
 }
 
 @media  (min-width:768px) {
   .service__container{
     grid-template-columns: repeat(2, 220px);
+  }
+
+  .menu__container{
+    grid-template-columns: repeat(3, 180px);
   }
 }
 
@@ -648,6 +662,39 @@ img {
   .service__img{
     width: 180px;
     margin-bottom: 2rem;
+  }
+
+  .menu__container{
+    grid-template-columns: repeat(4, 260px);
+    row-gap: 2rem;
+  }
+
+  .menu__card{
+    padding: 1rem 1.5rem 2rem;
+    border-radius: 2rem;
+  }
+
+  .menu__img{
+    width: 160px;
+  }
+
+  .menu__name,
+  .menu__price{
+    font-size: var(--h2-font-size);
+  }
+
+  .menu__amount{
+    font-size: var(--normal-font-size);
+    margin-block: 0.5rem 1rem;
+  }
+
+  .menu__button{
+    right: 1.5rem;
+    bottom: 2rem;
+    width: 48px;
+    height: 48px;
+    border-radius: 1rem;
+    font-size: 2rem;
   }
 }
 
